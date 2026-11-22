@@ -17,3 +17,10 @@
   tags: ["Python", "Data Analysis"]
   featured: true
 
+- title: "CNN"
+  url: "/404.html"
+  image: "/assets/images/placeholder-project.svg"
+  description: "Optimized Convolutional Neural Network built on Fashion MNIST data."
+  tags: ["CUDA", "Deep Learning"]
+  featured: true
+
