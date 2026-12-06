@@ -1,13 +1,13 @@
 # SITE SETTINGS
 
-title: "Rithwik Ghanta"
+title: "Rithwik Vani"
 description: "Connecting molecular polymer architecture to bulk properties"
 url: "https://rithwik94.github.io"  # Your GitHub Pages URL
 baseurl: ""  # Leave empty if hosted at root
 
 # --- Personal Info ---
 author:
-  name: "Rithwik Ghanta"
+  name: "Rithwik Vani"
   title: "Ph.D. Candidate"
   affiliation: "University of Illinois Urbana Champaign"
   affiliation_url: "https://kuenstler.web.illinois.edu/"
